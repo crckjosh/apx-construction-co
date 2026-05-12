@@ -1,0 +1,15 @@
+{
+  "name": "apx-construction-co",
+  "version": "1.0.0",
+  "description": "APEX Construction Company Website",
+  "main": "apx construction co.html",
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": ["construction", "website"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.0"
+  }
+}
